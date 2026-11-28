@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Workspace Dashboard | Sankalp Visual Studio</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="background: #02141c; min-height: 100vh;">
+
+<!-- Employee Topbar -->
+<nav class="navbar navbar-dark bg-dark px-3 py-3" style="background:#031a24 !important; border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="dashboard.php">
+            <img src="../assets/images/logo.png" alt="Sankalp Visual Studio" style="width:36px;height:36px;border-radius:50%;background:#ffffff;padding:2px;border:1px solid var(--gold);">
+            <div>
+                <span class="fw-bold fs-6 d-block">Sankalp Editor Workspace</span>
+                <span class="small text-warning" style="font-size:11px;">Surat HQ • Creative Staff Portal</span>
+            </div>
+        </a>
+
+        <div class="d-flex align-items-center gap-3">
+            <a href="../index.php" target="_blank" class="btn btn-sm btn-outline-secondary text-light">
+                <i class="bi bi-box-arrow-up-right me-1"></i> Live Website
+            </a>
+            <div class="d-none d-md-flex align-items-center gap-2">
+                <div style="width:32px;height:32px;border-radius:50%;background:var(--gold);color:#02141c;font-weight:bold;display:flex;align-items:center;justify-content:center;">
+                    I                </div>
+                <div>
+                    <span class="text-white small fw-bold d-block">Isha Golakiya</span>
+                    <span class="badge bg-dark border border-secondary text-warning" style="font-size:10px;">SVS-ED01</span>
+                </div>
+            </div>
+            <a href="logout.php" class="btn btn-sm btn-danger">
+                <i class="bi bi-power me-1"></i> Logout
+            </a>
+        </div>
+    </div>
+</nav>
+
+<div class="container-fluid px-lg-5 py-4">
+    <!-- Employee Subnav -->
+    <div class="d-flex gap-2 flex-wrap mb-4 pb-2 border-bottom border-secondary">
+        <a href="dashboard.php" class="btn btn-sm btn-primary-orange">
+            <i class="bi bi-speedometer2 me-1"></i> My Dashboard
+        </a>
+        <a href="tasks.php" class="btn btn-sm btn-outline-secondary text-light">
+            <i class="bi bi-check2-square me-1"></i> My Tasks & Deadlines
+                    </a>
+        <a href="projects.php" class="btn btn-sm btn-outline-secondary text-light">
+            <i class="bi bi-kanban-fill me-1"></i> Assigned Projects
+            <span class="badge bg-secondary ms-1">0</span>
+        </a>
+        <a href="submit_work.php" class="btn btn-sm btn-outline-warning">
+            <i class="bi bi-cloud-arrow-up-fill me-1"></i> Submit Work
+        </a>
+        <a href="profile.php" class="btn btn-sm btn-outline-secondary text-light">
+            <i class="bi bi-person-circle me-1"></i> My Profile
+        </a>
+    </div>
+
+    <!-- Personal Welcome Banner -->
+    <div class="custom-card p-4 mb-4 rounded-4" style="background: linear-gradient(135deg, rgba(6,37,50,0.9) 0%, rgba(2,20,28,0.95) 100%); border-color: rgba(247,185,20,0.35);">
+        <div class="row align-items-center g-3">
+            <div class="col-md-8">
+                <div class="d-flex align-items-center gap-3">
+                    <div style="width:58px;height:58px;border-radius:50%;background:rgba(247,185,20,0.15);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:24px;font-weight:bold;flex-shrink:0;">
+                        I                    </div>
+                    <div>
+                        <h4 class="fw-bold text-white mb-1">
+                            Welcome Back, Isha Golakiya!
+                        </h4>
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                            <span class="badge bg-dark border border-warning text-warning">SVS-ED01</span>
+                            <span class="text-secondary small">Senior Video Editor</span>
+                            <span class="text-secondary small">• Surat Post-Production Studio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-md-end">
+                <a href="submit_work.php" class="btn-primary-orange py-2 px-4 d-inline-block text-decoration-none">
+                    <i class="bi bi-upload me-1"></i> Submit Completed Work →
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Metrics Stats Row -->
+    <div class="row g-3 mb-4">
+        <!-- Card 1: Assigned Projects -->
+        <div class="col-xl-3 col-sm-6">
+            <div class="admin-card-stat p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary small text-uppercase fw-bold">Assigned Projects</span>
+                    <h3 class="fw-bold text-white mb-0 mt-1">0</h3>
+                    <small class="text-warning">Client production sets</small>
+                </div>
+                <div class="service-icon-box mb-0 text-warning border-warning" style="width:48px;height:48px;font-size:22px;">
+                    <i class="bi bi-kanban"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2: Open Tasks -->
+        <div class="col-xl-3 col-sm-6">
+            <div class="admin-card-stat p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary small text-uppercase fw-bold">Tasks In Progress</span>
+                    <h3 class="fw-bold text-white mb-0 mt-1">0</h3>
+                    <small class="text-info">
+                        0 Urgent Priority
+                    </small>
+                </div>
+                <div class="service-icon-box mb-0 text-info border-info" style="width:48px;height:48px;font-size:22px;">
+                    <i class="bi bi-clock-history"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3: Under Review -->
+        <div class="col-xl-3 col-sm-6">
+            <div class="admin-card-stat p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary small text-uppercase fw-bold">Under Client Review</span>
+                    <h3 class="fw-bold text-white mb-0 mt-1">0</h3>
+                    <small class="text-secondary">Awaiting feedback / sign-off</small>
+                </div>
+                <div class="service-icon-box mb-0 text-light border-secondary" style="width:48px;height:48px;font-size:22px;">
+                    <i class="bi bi-eye-fill"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4: Completed -->
+        <div class="col-xl-3 col-sm-6">
+            <div class="admin-card-stat p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary small text-uppercase fw-bold">Completed Tasks</span>
+                    <h3 class="fw-bold text-white mb-0 mt-1">0</h3>
+                    <small class="text-success"><i class="bi bi-check2-all"></i> Successfully Delivered</small>
+                </div>
+                <div class="service-icon-box mb-0 text-success border-success" style="width:48px;height:48px;font-size:22px;">
+                    <i class="bi bi-check2-circle"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Tasks Queue & Deadlines -->
+    <div class="row g-4">
+        <!-- Left: Active Tasks -->
+        <div class="col-lg-8">
+            <div class="custom-card p-4 h-100">
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <div>
+                        <h5 class="fw-bold text-white mb-0">My Active Tasks & Milestones</h5>
+                        <small class="text-secondary">Keep an eye on deadlines and update your progress</small>
+                    </div>
+                    <a href="tasks.php" class="text-warning small fw-bold text-decoration-none">View All My Tasks →</a>
+                </div>
+
+                                    <div class="text-center py-5">
+                        <i class="bi bi-check-circle-fill text-success fs-1 mb-2 d-block"></i>
+                        <h6 class="text-white fw-bold">All caught up!</h6>
+                        <p class="text-secondary small">You have no pending tasks right now. Great job!</p>
+                    </div>
+                            </div>
+        </div>
+
+        <!-- Right: Assigned Projects Progress & Recent Submissions -->
+        <div class="col-lg-4">
+            <!-- Projects Progress -->
+            <div class="custom-card p-4 mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h6 class="fw-bold text-white mb-0">Assigned Client Projects</h6>
+                    <a href="projects.php" class="small text-warning text-decoration-none">View All →</a>
+                </div>
+
+                                    <p class="text-secondary small mb-0">No active client projects assigned yet.</p>
+                            </div>
+
+            <!-- Recent Submissions History -->
+            <div class="custom-card p-4">
+                <h6 class="fw-bold text-white mb-3">My Recent Submissions</h6>
+
+                                    <p class="text-secondary small mb-0">No work deliverables submitted yet. Use <a href="submit_work.php" class="text-warning">Submit Work</a> when you finish a cut.</p>
+                            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
