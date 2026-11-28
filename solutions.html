@@ -68,14 +68,14 @@
     <div class="svs-sidebar-portals">
         <span class="svs-sidebar-section-label">TEAM & CLIENT ACCESS</span>
         <div class="svs-portals-grid">
-            <a href="admin/login.html" class="svs-portal-pill portal-admin text-decoration-none">
+            <a href="admin/login.php" class="svs-portal-pill portal-admin text-decoration-none">
                 <i class="bi bi-shield-lock-fill text-warning"></i>
                 <div>
                     <strong class="d-block text-white">Admin Console</strong>
                     <small class="text-secondary">Secure Login</small>
                 </div>
             </a>
-            <a href="employee/login.html" class="svs-portal-pill portal-employee text-decoration-none">
+            <a href="employee/login.php" class="svs-portal-pill portal-employee text-decoration-none">
                 <i class="bi bi-person-badge-fill text-info"></i>
                 <div>
                     <strong class="d-block text-white">Employee Portal</strong>
@@ -153,7 +153,7 @@
             <!-- STUDIO & HARDWARE REMOVED AND REPLACED WITH EMPLOYEE LOGIN & WORK/ROLE SHOWCASE -->
             <li class="sidebar-employee-slot mt-2">
                                     <!-- When NOT Logged In: Direct Employee Login Option -->
-                    <a href="employee/login.html" class="sidebar-emp-login-btn text-decoration-none d-flex align-items-center justify-content-between p-2 px-3 rounded-3" style="background: rgba(6,37,50,0.8); border: 1px solid rgba(247,185,20,0.3); transition: all 0.3s ease;">
+                    <a href="employee/login.php" class="sidebar-emp-login-btn text-decoration-none d-flex align-items-center justify-content-between p-2 px-3 rounded-3" style="background: rgba(6,37,50,0.8); border: 1px solid rgba(247,185,20,0.3); transition: all 0.3s ease;">
                         <div class="d-flex align-items-center gap-2">
                             <div style="width:32px; height:32px; border-radius:50%; background:rgba(247,185,20,0.15); color:var(--gold); display:flex; align-items:center; justify-content:center; font-size:16px;">
                                 <i class="bi bi-person-badge-fill"></i>
@@ -505,12 +505,12 @@
                     <li><a href="studio.html" class="text-secondary small text-decoration-none">Our Studio & Gear</a></li>
                     <li><a href="testimonials.html" class="text-secondary small text-decoration-none">Client Reviews</a></li>
                     <li>
-                        <a href="admin/login.html" class="text-muted small text-decoration-none">
+                        <a href="admin/login.php" class="text-muted small text-decoration-none">
                             <i class="bi bi-shield-lock me-1"></i> Admin Portal
                         </a>
                     </li>
                     <li>
-                        <a href="employee/login.html" class="text-muted small text-decoration-none">
+                        <a href="employee/login.php" class="text-muted small text-decoration-none">
                             <i class="bi bi-person-badge me-1"></i> Employee Portal
                         </a>
                     </li>
@@ -639,7 +639,7 @@
                 <div id="letsCreateFeedback" class="mb-4" style="display: none;"></div>
 
                 <!-- Intake Form -->
-                <form id="letsCreateForm" method="POST" action="https://api.whatsapp.com/send?phone=918200515412" target="_blank" novalidate>
+                <form id="letsCreateForm" method="POST" action="submit_project.php" novalidate>
 
                     <!-- SECTION 1: CONTACT INFO -->
                     <div class="form-section-block mb-4">
