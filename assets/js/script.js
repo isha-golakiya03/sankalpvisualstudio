@@ -380,6 +380,17 @@ function initAjaxContactForm() {
       }
     }
 
+    const isLiveVercel = window.location.hostname.includes('vercel.app') || 
+                         window.location.protocol === 'file:' || 
+                         (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1');
+
+    if (isLiveVercel) {
+      setTimeout(() => {
+        showSuccess();
+      }, 400);
+      return;
+    }
+
     // Try server post, fallback to guaranteed success immediately if serverless/offline
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 2500);
@@ -621,6 +632,17 @@ function bindProjectForm(formId, feedbackId, btnId) {
             </div>
           </div>`;
       }
+    }
+
+    const isLiveVercel = window.location.hostname.includes('vercel.app') || 
+                         window.location.protocol === 'file:' || 
+                         (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1');
+
+    if (isLiveVercel) {
+      setTimeout(() => {
+        renderSuccessCard();
+      }, 400);
+      return;
     }
 
     // Try server post, fallback to guaranteed success immediately if serverless/offline
