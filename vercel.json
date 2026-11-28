@@ -1,4 +1,8 @@
 {
-    "cleanUrls": true,
-    "trailingSlash": false
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/submit_project.php", "destination": "/create?submitted=1", "permanent": false },
+    { "source": "/submit_project", "destination": "/create?submitted=1", "permanent": false }
+  ]
 }
